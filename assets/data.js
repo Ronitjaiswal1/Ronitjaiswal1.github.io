@@ -65,7 +65,10 @@ window.PROJECTS = [
       { v: "SHA-256", l: "frozen evaluation holdout, re-verified in CI" },
     ],
     stack: ["Python", "FastAPI", "SQLAlchemy", "Pillow / NumPy", "React", "TypeScript", "Docker"],
-    links: { code: "https://github.com/Ronitjaiswal1/return-evidence-integrity-engine" },
+    links: {
+      code: "https://github.com/Ronitjaiswal1/return-evidence-integrity-engine",
+      live: "https://ronitjaiswal1.github.io/return-evidence-integrity-engine/",
+    },
   },
   {
     id: "entity",
