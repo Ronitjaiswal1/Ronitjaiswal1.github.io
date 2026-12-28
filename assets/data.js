@@ -232,6 +232,26 @@ window.PROJECTS = [
     },
   },
   {
+    id: "onetransit",
+    title: "OneTransit",
+    tagline: "Delhi bus-network digital twin with live map, ETAs and crew rostering",
+    year: "2026",
+    cats: ["web", "research"],
+    role: "Solo",
+    summary:
+      "A SimPy discrete-event twin of an 18-route, 767-stop synthetic Delhi bus network on real OpenStreetMap roads. It streams every bus to a MapLibre/deck.gl map over WebSockets, tracks 17 KPIs and 10 alert types, compares control policies over 10 paired seeds, predicts arrivals with LightGBM and conformal intervals, and builds legal crew rosters with OR-Tools.",
+    metrics: [
+      { v: "71 s", l: "ETA test MAE vs 94 s historical median (synthetic held-out days)" },
+      { v: "+2.2 pts", l: "on-time performance from signal priority, 95% CI [1.9, 2.5] (synthetic)" },
+      { v: "0", l: "working-time violations in optimised crew roster (greedy baseline: 183)" },
+    ],
+    stack: ["Python", "SimPy", "FastAPI", "WebSockets", "LightGBM", "OR-Tools", "React", "MapLibre", "deck.gl"],
+    links: {
+      code: "https://github.com/Ronitjaiswal1/One_Transit",
+      live: "https://ronitjaiswal1.github.io/One_Transit/",
+    },
+  },
+  {
     id: "drishti",
     title: "Drishti Edge",
     tagline: "Qualcomm edge-AI problem · on-device retail analytics",
