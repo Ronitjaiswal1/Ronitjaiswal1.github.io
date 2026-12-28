@@ -61,7 +61,7 @@ window.PROJECTS = [
       "Five explainable image signals (a from-scratch DCT perceptual hash for reuse detection, Error Level Analysis forensics, SKU match, claim/photo consistency and image quality) feed a transparent aggregator. Output: a 0–100 score, a risk tier, a recommended action and the merchant's ₹ impact.",
     metrics: [
       { v: "5", l: "explainable signals, no black-box model" },
-      { v: "362", l: "automated tests, incl. red-team cases" },
+      { v: "366", l: "automated tests, incl. red-team cases" },
       { v: "SHA-256", l: "frozen evaluation holdout, re-verified in CI" },
     ],
     stack: ["Python", "FastAPI", "SQLAlchemy", "Pillow / NumPy", "React", "TypeScript", "Docker"],
