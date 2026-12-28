@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ronit Jaiswal: Software Engineer</title>
+  <meta name="description" content="Portfolio of Ronit Jaiswal: Windows systems diagnostics, applied ML (entity resolution, computer vision, document translation) and production full-stack apps. Founder of Rebuilt Pixel.">
+  <meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#15161a" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://ronitjaiswal1.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ronit Jaiswal: Software Engineer">
+  <meta property="og:description" content="Systems, applied ML and full-stack projects, each with measured results.">
+  <meta property="og:url" content="https://ronitjaiswal1.github.io/">
+  <meta property="og:image" content="https://ronitjaiswal1.github.io/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script>
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (t) document.documentElement.dataset.theme = t;
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap topbar__inner">
+      <a class="brand" href="#top" aria-label="Ronit Jaiswal, home">RJ<span aria-hidden="true">.</span></a>
+      <nav aria-label="Primary">
+        <ul class="nav">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#index">Index</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Toggle dark mode" data-theme-toggle>
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="top">
+      <p class="eyebrow mono" data-role></p>
+      <h1 class="hero__title">
+        <span data-name></span><br>
+        <em>builds software that shows its working.</em>
+      </h1>
+      <p class="hero__intro" data-intro></p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#work">See selected work</a>
+        <a class="btn btn--ghost" data-github target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+      <dl class="hero__stats" aria-label="At a glance">
+        <div><dt class="mono">Projects in this portfolio</dt><dd data-count-projects></dd></div>
+        <div><dt class="mono">Automated tests written</dt><dd>2,000+</dd></div>
+        <div><dt class="mono">Research internships</dt><dd>2</dd></div>
+      </dl>
+    </section>
+
+    <section class="section wrap" id="work" aria-labelledby="work-h">
+      <div class="section__head">
+        <p class="mono section__num">01</p>
+        <h2 id="work-h">Selected work</h2>
+        <p class="section__lede">Six projects, each with the number it was measured by and the conditions it was measured under.</p>
+      </div>
+      <div class="featured" data-featured></div>
+    </section>
+
+    <section class="section wrap" id="index" aria-labelledby="index-h">
+      <div class="section__head">
+        <p class="mono section__num">02</p>
+        <h2 id="index-h">Project index</h2>
+        <p class="section__lede">Everything worth showing, filterable. Private repositories are described here without code links.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter projects" data-filters></div>
+      <ol class="index" data-index aria-live="polite"></ol>
+    </section>
+
+    <section class="section wrap" id="venture" aria-labelledby="venture-h">
+      <div class="venture">
+        <p class="mono section__num">03</p>
+        <h2 id="venture-h" data-company-name></h2>
+        <p data-company-blurb></p>
+        <a class="btn btn--primary" data-company-url target="_blank" rel="noopener">Visit Rebuilt Pixel ↗</a>
+      </div>
+    </section>
+
+    <section class="section wrap" id="experience" aria-labelledby="exp-h">
+      <div class="section__head">
+        <p class="mono section__num">04</p>
+        <h2 id="exp-h">Experience</h2>
+      </div>
+      <ol class="timeline" data-experience></ol>
+    </section>
+
+    <section class="section wrap" id="contact" aria-labelledby="contact-h">
+      <div class="section__head">
+        <p class="mono section__num">05</p>
+        <h2 id="contact-h">Get in touch</h2>
+        <p class="section__lede">Open to software engineering and ML roles, and to project work through Rebuilt Pixel.</p>
+      </div>
+      <ul class="contact" data-contact></ul>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <p class="mono">© <span data-year></span> Ronit Jaiswal · Hand-built, no framework · Hosted on GitHub Pages</p>
+  </footer>
+
+  <noscript><p class="wrap">This page needs JavaScript to list projects. See <a href="https://github.com/Ronitjaiswal1">github.com/Ronitjaiswal1</a>.</p></noscript>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/main.js"></script>
+</body>
+</html>
