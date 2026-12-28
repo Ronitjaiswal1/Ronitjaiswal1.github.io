@@ -107,7 +107,10 @@ window.PROJECTS = [
     ],
     stack: ["PaddleOCR PP-StructureV3", "IndicTrans2", "FastAPI", "SQLite / Alembic", "Next.js", "KaTeX", "Docker"],
     notes: "Batch MVP: inference runs on Kaggle; Hindi translation quality itself not yet measured.",
-    links: { code: "https://github.com/Ronitjaiswal1/techdoc" },
+    links: {
+      code: "https://github.com/Ronitjaiswal1/techdoc",
+      live: "https://ronitjaiswal1.github.io/techdoc/",
+    },
   },
   {
     id: "traffic",
