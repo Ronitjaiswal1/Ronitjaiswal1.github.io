@@ -106,7 +106,7 @@ window.PROJECTS = [
       { v: "0.96%", l: "character error rate on a held-out page" },
     ],
     stack: ["PaddleOCR PP-StructureV3", "IndicTrans2", "FastAPI", "SQLite / Alembic", "Next.js", "KaTeX", "Docker"],
-    notes: "Batch MVP: inference runs on Kaggle; Hindi translation quality itself not yet measured.",
+    notes: "Batch MVP: inference runs on Kaggle; the live demo replays recorded runs. Fine-tuning raised Shiksha chrF++ 63.37 → 67.09; no human evaluation yet.",
     links: {
       code: "https://github.com/Ronitjaiswal1/techdoc",
       live: "https://ronitjaiswal1.github.io/techdoc/",
