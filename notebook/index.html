@@ -238,11 +238,11 @@ footer{padding:40px 0 70px; text-align:center; color:var(--muted); font-size:14p
       <p class="kicker fade" data-reveal="contact">Contact <b>·</b> say hello</p>
       <h2 class="write">Let's make something good.</h2>
       <div class="fade" data-reveal="contact">
-        <!-- PLACEHOLDER EMAIL: set ME.email in the script below -->
         <a class="email" id="email" href="#"></a>
         <p style="color:var(--muted);margin:0">Open to software engineering and ML roles, and to project work through <a href="https://ronitjaiswal1.github.io/rebuilt-pixel/">Rebuilt Pixel</a>.</p>
         <div class="hero__btns">
           <a class="btn" id="mainlink" href="#" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="btn ghost" id="linkedin" href="#" target="_blank" rel="noopener">LinkedIn ↗</a>
           <a class="btn ghost" href="../">Classic portfolio</a>
         </div>
       </div>
@@ -293,16 +293,18 @@ const ME = {
   headline: 'I build software that shows its *working*.',
   subline: 'Developer with a curious mind. AI systems, ML pipelines and web apps that come with their own evidence, and feel a little bit like play.',
   aboutHeading: 'Part engineer, part researcher, fully caffeinated.',
-  about: "I'm Ronit, a software engineer who likes proving things work. I've built Windows diagnostics in C++, a multilingual ML pipeline over 1.7M records, computer vision at IIT Bombay and production web apps. Through Rebuilt Pixel I help small businesses with AI, web and cloud work.",
-  email: 'hello@ronitjaiswal.example', // PLACEHOLDER: replace with your real email
+  about: "I'm Ronit, a B.Tech CSE (AI & ML) student at the University of Delhi who likes proving things work. As an IASc–INSA–NASI Summer Research Fellow I built computer vision at IIT Bombay; I've also built Windows diagnostics in C++, a multilingual ML pipeline over 1.7M records and production web apps. Through Rebuilt Pixel I help small businesses with AI, web and cloud work.",
+  email: 'satyamjeeisc@gmail.com',
   instagram: 'https://github.com/Ronitjaiswal1', // main link
+  linkedin: 'https://www.linkedin.com/in/ronitjaiswal-rj/',
 };
 const SKILLS = ['AI solutions', 'Machine learning', 'Full-stack web apps', 'Android apps', 'Systems & performance', 'Cloud & DevOps'];
 const FACTS = [
   ['366', 'tests behind the return-fraud evidence engine'],
   ['0.965', 'leaderboard F0.5, Amazon ML Challenge 2026 (team)'],
   ['341×', 'fewer CPU cycles, measured with bootstrap CIs'],
-  ['2', 'research internships: IIT Bombay and IIST'],
+  ['INSA', 'IASc–INSA–NASI Summer Research Fellow, 2026'],
+  ['SIH', 'Smart India Hackathon 2024 national finalist'],
 ];
 const STEPS = [
   { title: 'Talk',   line: "We pin down the problem and what 'done' looks like, in plain words.", icon: 'talk' },
@@ -354,6 +356,7 @@ $('#grid').innerHTML = WORK.map(w =>
   '</p><span class="go">' + (w.demo ? 'DEMO' : 'Visit ↗') + '</span></a>').join('');
 const em = $('#email'); em.textContent = ME.email; em.href = 'mailto:' + ME.email;
 $('#mainlink').href = ME.instagram;
+$('#linkedin').href = ME.linkedin;
 $('#year').textContent = new Date().getFullYear();
 if (coarse) $('#hint').textContent = 'scroll down. the pen keeps writing ✎';
 

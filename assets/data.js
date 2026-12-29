@@ -8,8 +8,8 @@ window.PROFILE = {
     "I build software that comes with its own evidence: Windows diagnostics confirmed by ETW traces, ML pipelines scored on frozen held-out sets, and production web apps people actually use.",
   github: "https://github.com/Ronitjaiswal1",
   // Fill these in to show them in the contact section. Empty = hidden.
-  email: "",
-  linkedin: "",
+  email: "satyamjeeisc@gmail.com",
+  linkedin: "https://www.linkedin.com/in/ronitjaiswal-rj/",
   resume: "",
   company: {
     name: "Rebuilt Pixel",
@@ -153,6 +153,27 @@ window.PROJECTS = [
 
   // ---- Index (non-featured) ----
   {
+    id: "fabricops",
+    featured: true,
+    title: "FabricOps",
+    tagline: "Multi-tenant platform reliability engineering on Kubernetes",
+    year: "2026",
+    cats: ["systems", "web"],
+    role: "Solo",
+    summary:
+      "A multi-tenant workload-orchestration MVP on single-node k3s and Docker Compose: tenant quotas, leader election, observability, PowerShell automation and incident runbooks. Each reliability claim is backed by a load or failure test.",
+    metrics: [
+      { v: "194 → 132 s", l: "1,200 jobs, autoscaled 1–6 workers vs fixed 2 (32% less time)" },
+      { v: "9.2 s", l: "dispatcher failover, no jobs lost" },
+      { v: "1,201/1,201", l: "quiet-tenant jobs accepted while a noisy tenant was throttled" },
+    ],
+    stack: ["Kubernetes (k3s)", "Helm", "Docker", "Celery", "Redis", "PostgreSQL", "Prometheus", "Jaeger", "k6", "PowerShell"],
+    notes: "Fixed PID 1 SIGTERM handling (shutdown 92 s → 2.8 s) and a Jaeger OOM; 54 tests, 22/22 smoke tests.",
+    links: {},
+    private: true,
+    privateNote: "Local repository: walkthrough on request",
+  },
+  {
     id: "tnp",
     title: "DU Training & Placement Cell website",
     tagline: "Official production site, Faculty of Technology, University of Delhi",
@@ -268,15 +289,15 @@ window.PROJECTS = [
 window.EXPERIENCE = [
   {
     org: "IIT Bombay",
-    role: "Research intern: computer vision",
-    when: "2026",
+    role: "Research intern · IASc–INSA–NASI Summer Research Fellow",
+    when: "Jun – Jul 2026",
     text: "Built the Traffic Impedance System: single-camera vehicle speed on curved roads and level-of-service metrics.",
   },
   {
-    org: "IIST",
+    org: "Indian Institute of Space Science & Technology",
     role: "Research intern: agent-based modelling",
-    when: "2026",
-    text: "GIS-based epidemic and national socio-economic simulations of India in NetLogo and Python/Mesa.",
+    when: "Jun – Jul 2025",
+    text: "Agent-based models in NetLogo on GIS data: game-theoretic dynamics, cooperation and competition, epidemic and national simulations.",
   },
   {
     org: "Training & Placement Cell, Faculty of Technology, University of Delhi",
@@ -290,4 +311,26 @@ window.EXPERIENCE = [
     when: "2026 –",
     text: "AI & tech services studio for small businesses and startups.",
   },
+];
+
+window.EXPERIENCE.push({
+  org: "IEEE Student Chapter, Faculty of Technology, University of Delhi",
+  role: "Vice Chair",
+  when: "Leadership",
+  text: "Help run the student chapter's technical events and activities.",
+});
+
+window.EDUCATION = {
+  school: "Faculty of Technology, University of Delhi",
+  degree: "B.Tech, Computer Science & Engineering (AI & ML)",
+  when: "2023 – 2027",
+};
+
+window.ACHIEVEMENTS = [
+  { title: "IASc–INSA–NASI Summer Research Fellow", detail: "2026 · research fellowship at IIT Bombay" },
+  { title: "International Space Games 2026", detail: "Team India researcher (HSE University, Russia); space life-support research at Earth Laboratory, IIT Roorkee" },
+  { title: "Smart India Hackathon 2024", detail: "National Grand Finale finalist · DTC bus-scheduling prototype" },
+  { title: "Amazon ML Challenge", detail: "2026: rank 1906 · 2025: top 5%" },
+  { title: "Hackathon wins", detail: "Cloudflare Hackathon winner · 1st, Kirori Mal College Hackathon 2025 · 3rd, IIIT Delhi Tech Crisis 2025" },
+  { title: "Finalist", detail: "India Innovates 2026 · GfG Hack for Viksit Bharat 2026" },
 ];

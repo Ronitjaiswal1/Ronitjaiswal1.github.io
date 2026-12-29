@@ -93,6 +93,13 @@
       '</h3><p class="role">' + esc(x.role) + "</p><p>" + esc(x.text) + "</p></div></li>";
   }).join("");
 
+  // Recognition + education
+  $("[data-awards]").innerHTML = (window.ACHIEVEMENTS || []).map(function (a) {
+    return '<li class="reveal"><span class="award__t">' + esc(a.title) + '</span><span class="award__d">' + esc(a.detail) + "</span></li>";
+  }).join("");
+  var E = window.EDUCATION;
+  if (E) $("[data-education]").innerHTML = '<span class="mono">Education</span> ' + esc(E.degree) + " · " + esc(E.school) + " · " + esc(E.when);
+
   // Contact (only filled-in channels are shown)
   var ch = [
     P.email && { k: "Email", v: P.email, href: "mailto:" + P.email },
